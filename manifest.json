@@ -1,0 +1,17 @@
+{
+  "short_name": "TrilhaIA",
+  "name": "Trilha de Aprendizado com IA",
+  "description": "Crie caminhos de aprendizado personalizados usando Inteligência Artificial.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1998/1998664.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#020617",
+  "background_color": "#020617"
+}
